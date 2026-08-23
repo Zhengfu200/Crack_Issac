@@ -1,0 +1,6 @@
+# 备份压缩包与解压目录
+new/
+new.zip
+
+# Goldberg 模拟器运行时生成的缓存
+steam_settings/cache/
